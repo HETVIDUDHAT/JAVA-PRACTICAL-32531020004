@@ -1,4 +1,5 @@
 import java.util.Scanner;
+import java.util.InputMismatchException;
 
 public class DivisionCalculator {
     public static void main(String[] args) {
